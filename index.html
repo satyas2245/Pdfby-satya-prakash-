@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF by Satya Prakash | Learning Portal</title>
+<style>
+:root{--blue:#1457c5;--deep:#092b63;--pale:#edf4ff;--ink:#17243b;--muted:#63718a;--line:#dbe5f3}
+*{box-sizing:border-box}body{margin:0;background:#f7faff;color:var(--ink);font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.55}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.wrap{width:min(1120px,93%);margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:68px}.brand{font-weight:800;color:var(--deep);font-size:19px}.brand b{display:inline-grid;place-items:center;background:var(--blue);color:#fff;border-radius:10px;width:38px;height:38px;margin-right:8px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{font-size:14px;color:#34445f;text-decoration:none}.navbtns{display:flex;gap:8px}
+button,.btn{border:0;border-radius:10px;padding:10px 15px;background:var(--blue);color:white;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button.secondary,.btn.secondary{background:#fff;color:var(--blue);border:1px solid var(--line)}button.danger{background:#b42318}
+.hero{padding:48px 0;background:linear-gradient(120deg,#e8f1ff,#fff)}h1{font-size:clamp(32px,5vw,50px);line-height:1.15;color:var(--deep);margin:10px 0}h1 span{color:var(--blue)}.hero p{color:var(--muted);max-width:650px}
+.pill{display:inline-block;background:#dceaff;color:#164da5;padding:5px 12px;border-radius:30px;font-size:13px;font-weight:700}
+section{padding:34px 0}.section-title{color:var(--deep);margin:0 0 6px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.card h3{color:var(--deep);margin:4px 0}.icon{font-size:27px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1}
+input,select,textarea{width:100%;padding:11px;border:1px solid #cbd8eb;border-radius:9px;font:inherit;background:white;color:var(--ink)}label{display:block;font-weight:700;font-size:14px;margin:10px 0 5px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.tab.active{background:var(--deep)}.hidden{display:none!important}
+.notice{background:#fff8e6;border:1px solid #f2d28a;color:#694d0b;padding:12px;border-radius:10px;font-size:13px;margin:12px 0}
+.item{padding:12px;border:1px solid var(--line);border-radius:11px;margin:9px 0;background:white}.item small{color:var(--muted)}.item a{color:var(--blue);font-weight:700}
+.question{font-weight:700;margin:12px 0}.option{display:block;padding:9px;border:1px solid var(--line);border-radius:9px;margin:7px 0;cursor:pointer}.option:has(input:checked){border-color:var(--blue);background:var(--pale)}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:12px;background:#e6eefb}
+footer{background:#082453;color:#dbe7fb;padding:25px 0;margin-top:25px}
+@media(max-width:780px){.grid{grid-template-columns:1fr 1fr}nav{display:none}.nav{flex-wrap:wrap;padding:10px 0}.formgrid{grid-template-columns:1fr}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.navbtns button{padding:8px}.hero{padding:35px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home"><b>EM</b>PDF by Satya Prakash</a>
+<nav><a href="#courses">कक्षाएँ</a><a href="#notes">नोट्स</a><a href="#tests">टेस्ट</a><a href="#videos">वीडियो</a><a href="#account">अकाउंट</a></nav>
+<div class="navbtns"><button class="secondary" onclick="showPanel('account')">Login</button><button onclick="showPanel('admin')">Admin</button></div></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><span class="pill">सीखें • अभ्यास करें • आगे बढ़ें</span>
+<h1>आपकी पढ़ाई का साथी,<br><span>PDF by Satya Prakash</span></h1>
+<p>सभी कक्षाओं और प्रतियोगी परीक्षाओं के लिए नोट्स, वीडियो क्लास और अभ्यास टेस्ट — एक ही जगह।</p>
+<div class="row" style="max-width:400px"><a class="btn" href="#courses">पढ़ाई शुरू करें</a><a class="btn secondary" href="#tests">टेस्ट दें</a></div></div></section>
+
+<section id="courses"><div class="wrap"><h2 class="section-title">अपनी पढ़ाई चुनें</h2><p class="muted">कक्षा और परीक्षा के अनुसार तैयारी करें।</p>
+<div class="grid">
+<div class="card"><div class="icon">📘</div><h3>कक्षा 1–5</h3><p class="muted">प्राथमिक विषय और अभ्यास।</p></div>
+<div class="card"><div class="icon">📗</div><h3>कक्षा 6–8</h3><p class="muted">गणित, विज्ञान, भाषा और सामाजिक विज्ञान।</p></div>
+<div class="card"><div class="icon">🎓</div><h3>कक्षा 9–10</h3><p class="muted">बोर्ड तैयारी और महत्वपूर्ण प्रश्न।</p></div>
+<div class="card"><div class="icon">🧪</div><h3>कक्षा 11–12</h3><p class="muted">विज्ञान, कला और वाणिज्य।</p></div>
+<div class="card"><div class="icon">🏛️</div><h3>UPSC / SSC</h3><p class="muted">सामान्य अध्ययन और अभ्यास।</p></div>
+<div class="card"><div class="icon">📝</div><h3>PET / रेलवे / पुलिस</h3><p class="muted">प्रतियोगी परीक्षा की तैयारी।</p></div>
+</div></div></section>
+
+<section id="account"><div class="wrap"><h2 class="section-title">विद्यार्थी अकाउंट</h2><p class="muted">डेमो में अकाउंट की जानकारी इसी ब्राउज़र में सेव होती है।</p>
+<div class="grid"><div class="card"><h3>Registration</h3><label>पूरा नाम</label><input id="regName" placeholder="अपना नाम"><label>ईमेल</label><input id="regEmail" type="email" placeholder="name@example.com"><label>पासवर्ड</label><input id="regPass" type="password" placeholder="पासवर्ड"><button style="margin-top:12px" onclick="register()">अकाउंट बनाएँ</button></div>
+<div class="card"><h3>Login</h3><label>ईमेल</label><input id="loginEmail" type="email" placeholder="name@example.com"><label>पासवर्ड</label><input id="loginPass" type="password" placeholder="पासवर्ड"><button style="margin-top:12px" onclick="login()">Login करें</button><p id="accountMsg" class="muted"></p><button class="secondary" onclick="logout()">Logout</button></div>
+<div class="card"><h3>आपका अकाउंट</h3><p id="userInfo" class="muted">अभी Login नहीं किया गया है।</p><div class="notice">यह केवल फ्रंटएंड डेमो है। असली वेबसाइट पर सुरक्षित Login के लिए सर्वर और डेटाबेस जरूरी हैं।</div></div></div></div></section>
+
+<section id="notes"><div class="wrap"><h2 class="section-title">PDF नोट्स लाइब्रेरी</h2><p class="muted">Admin द्वारा जोड़ी गई PDF यहाँ दिखाई देंगी।</p><div id="notesList"><p class="muted">अभी कोई नोट्स अपलोड नहीं है।</p></div></div></section>
+
+<section id="tests"><div class="wrap"><h2 class="section-title">ऑनलाइन MCQ टेस्ट</h2><p class="muted">यह छोटा नमूना टेस्ट हल करके अपना स्कोर देखें।</p><div class="card" id="quiz">
+<div class="question">1. भारत का संविधान कब लागू हुआ?</div>
+<label class="option"><input type="radio" name="q1" value="0"> 15 अगस्त 1947</label><label class="option"><input type="radio" name="q1" value="1"> 26 जनवरी 1950</label><label class="option"><input type="radio" name="q1" value="0"> 26 नवंबर 1949</label>
+<div class="question">2. पानी का रासायनिक सूत्र क्या है?</div>
+<label class="option"><input type="radio" name="q2" value="1"> H₂O</label><label class="option"><input type="radio" name="q2" value="0"> CO₂</label><label class="option"><input type="radio" name="q2" value="0"> O₂</label>
+<div class="question">3. 12 × 8 कितना होता है?</div>
+<label class="option"><input type="radio" name="q3" value="0"> 84</label><label class="option"><input type="radio" name="q3" value="1"> 96</label><label class="option"><input type="radio" name="q3" value="0"> 108</label>
+<button onclick="checkQuiz()">रिजल्ट देखें</button> <button class="secondary" onclick="resetQuiz()">फिर से करें</button><p id="quizResult" aria-live="polite"></p>
+</div></div></section>
+
+<section id="videos"><div class="wrap"><h2 class="section-title">YouTube वीडियो क्लास</h2><p class="muted">नीचे Admin द्वारा जोड़ा गया YouTube वीडियो दिखाई देगा।</p><div class="card"><div id="videoArea" class="muted">अभी कोई वीडियो लिंक नहीं जोड़ा गया है।</div></div></div></section>
+
+<section id="admin"><div class="wrap"><h2 class="section-title">Admin Panel</h2><p class="muted">डेमो एडमिन पैनल — अपने कंप्यूटर/मोबाइल के ब्राउज़र में सामग्री जोड़कर देख सकते हैं।</p>
+<div class="notice"><b>महत्वपूर्ण:</b> डेमो एडमिन पासकोड <b>PDFSP2026</b> है। यह सुरक्षित प्रमाणीकरण नहीं है; इसे सार्वजनिक वेबसाइट पर ऐसे इस्तेमाल न करें।</div>
+<div class="card"><div class="formgrid"><div><label>Admin पासकोड</label><input id="adminPass" type="password" placeholder="डेमो पासकोड"></div><div style="align-self:end"><button onclick="unlockAdmin()">Admin खोलें</button></div></div><p id="adminMsg" class="muted"></p>
+<div id="adminTools" class="hidden">
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h3>PDF नोट्स जोड़ें</h3><label>नोट्स का नाम</label><input id="noteTitle" placeholder="जैसे: कक्षा 10 विज्ञान अध्याय 1"><label>PDF फाइल</label><input id="noteFile" type="file" accept="application/pdf"><button style="margin-top:10px" onclick="addNote()">नोट्स जोड़ें</button><p class="muted" id="noteMsg"></p>
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h3>YouTube वीडियो जोड़ें</h3><label>वीडियो का शीर्षक</label><input id="videoTitle" placeholder="वीडियो का नाम"><label>YouTube URL</label><input id="videoUrl" placeholder="https://www.youtube.com/watch?v=..."><button style="margin-top:10px" onclick="addVideo()">वीडियो जोड़ें</button><p id="videoMsg" class="muted"></p>
+</div></div></div></section>
+</main>
+<footer><div class="wrap"><b>PDF by Satya Prakash</b><p>सीखें, अभ्यास करें और अपने लक्ष्य की ओर बढ़ें।</p><small>© <span id="year"></span> PDF by Satya Prakash</small></div></footer>
+<script>
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+document.getElementById('year').textContent=new Date().getFullYear();
+function register(){let name=regName.value.trim(),email=regEmail.value.trim().toLowerCase(),pass=regPass.value;if(!name||!email||pass.length<6){accountMsg.textContent='नाम, सही ईमेल और कम से कम 6 अक्षर का पासवर्ड भरें।';return}let users=get('emj_users',{});if(users[email]){accountMsg.textContent='इस ईमेल से अकाउंट पहले से है।';return}users[email]={name,pass};put('emj_users',users);accountMsg.textContent='डेमो अकाउंट बन गया। अब Login करें।'}
+function login(){let email=loginEmail.value.trim().toLowerCase(),pass=loginPass.value,users=get('emj_users',{});if(users[email]&&users[email].pass===pass){put('emj_current',{email,name:users[email].name});renderUser();accountMsg.textContent='Login सफल (डेमो)।'}else accountMsg.textContent='ईमेल या पासवर्ड सही नहीं है।'}
+function logout(){localStorage.removeItem('emj_current');renderUser();accountMsg.textContent='Logout हो गया।'}
+function renderUser(){let u=get('emj_current',null);userInfo.textContent=u?'स्वागत है, '+u.name+' ('+u.email+')':'अभी Login नहीं किया गया है।'}renderUser();
+function checkQuiz(){let score=0,done=0;['q1','q2','q3'].forEach(q=>{let v=document.querySelector('input[name="'+q+'"]:checked');if(v){done++;score+=Number(v.value)}});quizResult.textContent=done<3?'कृपया सभी 3 प्रश्नों के उत्तर दें।':'आपका स्कोर: '+score+'/3';}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);quizResult.textContent='';}
+function unlockAdmin(){if(adminPass.value==='PDFSP2026'){adminTools.classList.remove('hidden');adminMsg.textContent='Admin demo खुल गया।'}else adminMsg.textContent='पासकोड गलत है।'}
+function renderNotes(){let notes=get('emj_notes',[]);notesList.innerHTML=notes.length?'':'<p class="muted">अभी कोई नोट्स अपलोड नहीं है।</p>';notes.forEach(n=>{let d=document.createElement('div');d.className='item';let a=document.createElement('a');a.href=n.url;a.download=n.name;a.textContent='PDF खोलें / डाउनलोड करें';let t=document.createElement('b');t.textContent=n.title+' — ';d.append(t,a);notesList.append(d)})}renderNotes();
+function addNote(){let f=noteFile.files[0],title=noteTitle.value.trim();if(!f||!title){noteMsg.textContent='नोट्स का नाम और PDF फाइल चुनें।';return}if(f.size>1500000){noteMsg.textContent='डेमो में 1.5 MB से छोटी PDF चुनें।';return}let r=new FileReader();r.onload=()=>{let ns=get('emj_notes',[]);ns.push({title,name:f.name,url:r.result});try{put('emj_notes',ns);renderNotes();noteMsg.textContent='नोट्स जोड़ दिए गए।'}catch(e){noteMsg.textContent='ब्राउज़र स्टोरेज भर गया। छोटी PDF चुनें।'}};r.readAsDataURL(f)}
+function addVideo(){let title=videoTitle.value.trim(),url=videoUrl.value.trim(),id='';try{let u=new URL(url);if(u.hostname.includes('youtu.be'))id=u.pathname.slice(1);else if(u.hostname.includes('youtube.com'))id=u.searchParams.get('v')||u.pathname.split('/').pop();}catch{}if(!title||!id||!/^[\w-]{11}$/.test(id)){videoMsg.textContent='सही YouTube वीडियो लिंक और शीर्षक डालें।';return}put('emj_video',{title,id});renderVideo();videoMsg.textContent='वीडियो जोड़ दिया गया।'}
+function renderVideo(){let v=get('emj_video',null);videoArea.innerHTML='';if(!v){videoArea.textContent='अभी कोई वीडियो लिंक नहीं जोड़ा गया है।';return}let h=document.createElement('h3');h.textContent=v.title;let iframe=document.createElement('iframe');iframe.className='video';iframe.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.id);iframe.title=v.title;iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';iframe.allowFullscreen=true;videoArea.append(h,iframe)}renderVideo();
+function showPanel(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+</script>
+</body></html>
